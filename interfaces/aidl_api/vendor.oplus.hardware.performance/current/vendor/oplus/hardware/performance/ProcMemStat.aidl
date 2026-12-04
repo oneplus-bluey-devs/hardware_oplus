@@ -25,7 +25,7 @@ package vendor.oplus.hardware.performance;
 parcelable ProcMemStat {
   String comm;
   boolean is_32bit = false;
-  int oom_score_adj = 0;
+  char oom_score_adj;
   int nr_fds = 0;
   int uid = 0;
   int pid = 0;
