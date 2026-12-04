@@ -13,9 +13,9 @@ import vendor.oplus.hardware.osense.client.OsenseControlInfo;
 @VintfStability
 interface IOsenseAidlHalReporter {
     int checkAccessPermission(String identity);
-    void osenseClrSceneAction(String identity, long request);
-    void osenseSetNotification(String identity, in OsenseAidlHalNotifyRequest osenseHalNotifyRequest);
-    void osenseSetSceneAction(String identity, in OsenseAidlHalSaRequest osenseHalSaRequest);
-    void osenseResetCtrlData(String identity);
-    void osenseSetCtrlData(String identity, in OsenseControlInfo ctrldata);
+    oneway void osenseClrSceneAction(String identity, long request);
+    oneway void osenseSetNotification(String identity, in OsenseAidlHalNotifyRequest osenseHalNotifyRequest);
+    oneway void osenseSetSceneAction(String identity, in OsenseAidlHalSaRequest osenseHalSaRequest);
+    oneway void osenseResetCtrlData(String identity);
+    oneway void osenseSetCtrlData(String identity, in OsenseControlInfo ctrldata);
 }

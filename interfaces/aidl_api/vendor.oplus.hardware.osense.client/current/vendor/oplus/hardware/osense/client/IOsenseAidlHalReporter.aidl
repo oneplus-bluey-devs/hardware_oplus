@@ -25,9 +25,9 @@ package vendor.oplus.hardware.osense.client;
 @VintfStability
 interface IOsenseAidlHalReporter {
   int checkAccessPermission(String identity);
-  void osenseClrSceneAction(String identity, long request);
-  void osenseSetNotification(String identity, in vendor.oplus.hardware.osense.client.OsenseAidlHalNotifyRequest osenseHalNotifyRequest);
-  void osenseSetSceneAction(String identity, in vendor.oplus.hardware.osense.client.OsenseAidlHalSaRequest osenseHalSaRequest);
-  void osenseResetCtrlData(String identity);
-  void osenseSetCtrlData(String identity, in vendor.oplus.hardware.osense.client.OsenseControlInfo ctrldata);
+  oneway void osenseClrSceneAction(String identity, long request);
+  oneway void osenseSetNotification(String identity, in vendor.oplus.hardware.osense.client.OsenseAidlHalNotifyRequest osenseHalNotifyRequest);
+  oneway void osenseSetSceneAction(String identity, in vendor.oplus.hardware.osense.client.OsenseAidlHalSaRequest osenseHalSaRequest);
+  oneway void osenseResetCtrlData(String identity);
+  oneway void osenseSetCtrlData(String identity, in vendor.oplus.hardware.osense.client.OsenseControlInfo ctrldata);
 }
