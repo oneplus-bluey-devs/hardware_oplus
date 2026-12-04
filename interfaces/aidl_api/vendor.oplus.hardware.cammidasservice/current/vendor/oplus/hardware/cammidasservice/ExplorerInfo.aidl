@@ -26,7 +26,7 @@ parcelable ExplorerInfo {
   int operationMode;
   double startTime;
   double endTime;
-  double[8] sensorDuration;
+  double[] sensorDuration;
   vendor.oplus.hardware.cammidasservice.ExplorerExceptionInfo exceptionInfo;
   vendor.oplus.hardware.cammidasservice.ExplorerModeInfo modeInfo;
   vendor.oplus.hardware.cammidasservice.ExplorerTempInfo tempInfo;

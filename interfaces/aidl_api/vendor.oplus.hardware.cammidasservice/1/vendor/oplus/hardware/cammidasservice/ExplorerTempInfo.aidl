@@ -23,9 +23,9 @@
 package vendor.oplus.hardware.cammidasservice;
 @VintfStability
 parcelable ExplorerTempInfo {
-  float[2] DDRTemp;
-  float[2] NPUTemp;
-  float[2] ISPTemp;
-  float[2] MAXCPUTemp;
-  float[2] surfaceTemp;
+  float[] DDRTemp;
+  float[] NPUTemp;
+  float[] ISPTemp;
+  float[] MAXCPUTemp;
+  float[] surfaceTemp;
 }

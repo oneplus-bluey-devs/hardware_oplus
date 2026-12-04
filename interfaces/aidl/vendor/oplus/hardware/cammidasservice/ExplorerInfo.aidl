@@ -14,7 +14,7 @@ parcelable ExplorerInfo {
     int operationMode;
     double startTime;
     double endTime;
-    double[8] sensorDuration;
+    double[] sensorDuration;
     ExplorerExceptionInfo exceptionInfo;
     ExplorerModeInfo modeInfo;
     ExplorerTempInfo tempInfo;
